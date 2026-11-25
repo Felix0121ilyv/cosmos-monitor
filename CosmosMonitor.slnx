@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/CosmosMonitor.Api/CosmosMonitor.Api.csproj" />
+    <Project Path="src/CosmosMonitor.Application/CosmosMonitor.Application.csproj" />
+    <Project Path="src/CosmosMonitor.Domain/CosmosMonitor.Domain.csproj" />
+    <Project Path="src/CosmosMonitor.Infrastructure/CosmosMonitor.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/CosmosMonitor.UnitTests/CosmosMonitor.UnitTests.csproj" />
+  </Folder>
+</Solution>
